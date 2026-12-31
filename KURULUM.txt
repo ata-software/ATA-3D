@@ -1,0 +1,20 @@
+ATA 3D • COC v8
+Tek ZIP tam sitedir. Küçük paketleri seçersen 01–07 arasındaki yedi ZIP’in tamamını aynı klasöre çıkar. Aynı adlı klasörlerin içeriklerini birleştir.
+ZIP'i tamamen çıkar. index.html ile aynı dizinde models, motion, portraits, previews, decoders ve studio.hdr dosyalarını kendi yapılarıyla koru. index.html dosyasını açarak inceleyebilirsin. Node.js kurulumu gerekmez.
+GitHub Pages için ZIP'in içeriğini depo köküne aktar. Dosya sayısı yüksek olduğu için GitHub Desktop kullanılabilir. Settings > Pages > Deploy from a branch > main > /(root) > Save. Önceki siteyi güncellerken eski dosyaları yeni paketle değiştir. Özel anahtar, .env veya .ata dosyaları ekleme.
+
+Kahramanlar · 3D
+Sekiz klasik kahraman 37 hareket içerir. Modelin altındaki hareket menüsünden saldırı, bekleme veya yürüyüş/uçuş seçeneklerini kullan. Modeller yerinde döngü olarak oynatılır. Oyunun parçacık, ses ve mermi efektleri pakete eklenmedi.
+Klasik seçeneği oyundan dönüştürülen temel modeldir. Kaya Kral / Kristal ve Gökyüzü seçenekleri bu site için üretilmiş 16 özel zırhlı modeldir. Resmî Golem Kral ve diğer indirilebilir kostümlerin dosyaları nm.rar içinde bulunmadığı için eklenemedi. Kralın özel zırhı resmî Golem Kral modeli değildir.
+Başka 3D kostüm eklemek için Yönetim > Modeller > Model ekle ekranında Kahraman kostümü listesinden hedefi seç. Model adı, tam dosya adı ve Drive bağlantısı gir, istersen kapak bağlantısı da ekle. Herkese açık yayımla seçeneğiyle kaydet. Model kendi animasyonlarını kullanır. Drive dosyalarının bağlantıya sahip herkese açık olması gerekir. Tarayıcı Google Drive indirmesini engellerse görüntüleyiciden yerel kopyayı seçebilirsin.
+
+2D kayıtlar
+134 kayıtta İlk, Orta ve Son seçenekleri bulunur. İskelet ve Hava İskeleti için yalnızca iki seviye kayıtlıdır. Bir seviyeye geçince seçili hareket varsa sürer, yoksa o seviyenin ilk hareketi oynar. Animasyon kareleri kaynak dokuların çözünürlüğüyle sınırlıdır. Portre ortaktır. Binalar sabittir.
+Ortak görünüm yazısı aynı hareket görselinin birden çok seviyede kullanıldığını belirtir. Can ve saniyelik hasarın başında bir isim varsa değerler o ana birliğe aittir. Bağımsız seviye verisi olmayan yardımcılar ve özel görünümler için ilgili ana birliğin gelişimi referans alınmıştır. Kalkanlı İskelet için Cadı, Yarasa için Gece Cadısı ve İskelet Balonu için taşıyıcı seviyesi örnek alınır.
+
+Diğer 3D modeller
+29 hayvan, yardımcı ve etkinlik modelinde 208 iskelet hareketi bulunur. Bazı kliplerde eksik eklemler başlangıç pozlarını üst ekleme göre korur. Dört ekipmanda uçuş ve eksen dönüşü bu görüntüleyici için hazırlanmıştır. Animasyon menüsünden hareketi değiştir.
+
+Yönetim
+Panel şifresi arayüz kontrolüdür. Yayımlanan kayıtlar ortak açık JSONBin üzerinden eşitlenir. Dışarıdan yazılabilir. Gizli bilgi ekleme. Yerleşik modeller site klasöründedir. Taslaklar sadece aynı tarayıcıda saklanır. Silme katalog kaydını kaldırır, sunucudaki dosyayı silmez. Birden fazla sürümden eşzamanlı kayıt yapma.
+Developed by ATA SOFTWARE
